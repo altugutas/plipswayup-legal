@@ -7,4 +7,4 @@ Published with GitHub Pages: https://altugutas.github.io/plipswayup-legal/
 - Privacy policy: English (#en), Deutsch (#de), Türkçe (#tr)
 - Terms of use: #terms
 
-Contact: plipswayop@gmail.com
+Contact: plipswayup@gmail.com
